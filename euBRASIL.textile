@@ -1,0 +1,8 @@
+CryptoMoeda REAL / Brasil
+
+Este é um projeto que será desenvolvido através da pioneira cryptomoeda BITcoin, considerando o fato da necessidade fundamental de identidade nas principais instituições financeiras de vários países. Este projeto será incluído a utilização de "identidade financeira", promovido através de uma assinatura eletrônica comprovada no formato aceito pelo Ministério da Fazenda ( CPF / CNPJ ).
+
+Este projeto será todo baseado na utilização de envio / recebimento de valores financeiros num formato de e-mail com assinatura eletrônica vinculada com a biometria de um Smart Phone desta forma o risco de utilização por terceiros fica vedado através da segurança biométrica pessoal e intransferível que permite que o envio / recebimento de valores seja efetuado sem risco ou extravio de valores financeiros.
+
+ 
+
